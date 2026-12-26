@@ -1,0 +1,38 @@
+{
+  "id": "step2_01",
+  "step": 2,
+  "order": 1,
+  "title": "かべの てまえで とまろう",
+  "description": "きょりセンサーで、かべの 10cm てまえで とまろう！",
+  "hint": "「まえに ずっと すすむ」→「きょりが 10cm より ちかい まで まつ」→「うごきを とめる」の じゅんばんに ならべよう。",
+  "parBlocks": 4,
+  "showGridDefault": false,
+  "allowedBlocks": [
+    "event_start",
+    "move_continuous",
+    "move_stop",
+    "control_wait_until",
+    "sensor_distance_less"
+  ],
+  "start": {
+    "x": 80,
+    "y": 200,
+    "angle": 0
+  },
+  "goal": {
+    "x": 352,
+    "y": 200,
+    "radius": 25,
+    "requireStop": true
+  },
+  "walls": [
+    {
+      "x": 480,
+      "y": 80,
+      "width": 40,
+      "height": 240
+    }
+  ],
+  "zones": [],
+  "lines": []
+}

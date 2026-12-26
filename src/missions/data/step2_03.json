@@ -1,0 +1,39 @@
+{
+  "id": "step2_03",
+  "step": 2,
+  "order": 3,
+  "title": "タッチして バック",
+  "description": "かべに タッチしたら、うしろに さがって ゴールしよう！",
+  "hint": "「タッチセンサーが おされている まで まつ」で かべに あたるのを まとう。そのあと「うしろに 2 かいてん すすむ」だよ。",
+  "parBlocks": 4,
+  "showGridDefault": true,
+  "allowedBlocks": [
+    "event_start",
+    "move_continuous",
+    "move_rotations",
+    "move_stop",
+    "control_wait_until",
+    "sensor_touch_pressed"
+  ],
+  "start": {
+    "x": 80,
+    "y": 200,
+    "angle": 0
+  },
+  "goal": {
+    "x": 270,
+    "y": 200,
+    "radius": 25,
+    "requireStop": true
+  },
+  "walls": [
+    {
+      "x": 500,
+      "y": 60,
+      "width": 40,
+      "height": 280
+    }
+  ],
+  "zones": [],
+  "lines": []
+}

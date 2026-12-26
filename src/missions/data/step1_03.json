@@ -1,0 +1,42 @@
+{
+  "id": "step1_03",
+  "step": 1,
+  "order": 3,
+  "title": "ななめに すすもう",
+  "description": "かべの あいだを ななめに とおって ゴールしよう！",
+  "hint": "90どの はんぶんは 45ど。「ひだりに 45ど まわる」で ななめを むいてから、3かいてん すすんでみよう。",
+  "parBlocks": 2,
+  "showGridDefault": true,
+  "allowedBlocks": [
+    "event_start",
+    "move_rotations",
+    "turn_angle"
+  ],
+  "start": {
+    "x": 100,
+    "y": 320,
+    "angle": 0
+  },
+  "goal": {
+    "x": 312,
+    "y": 108,
+    "radius": 25,
+    "requireStop": true
+  },
+  "walls": [
+    {
+      "x": 40,
+      "y": 40,
+      "width": 140,
+      "height": 140
+    },
+    {
+      "x": 260,
+      "y": 230,
+      "width": 120,
+      "height": 170
+    }
+  ],
+  "zones": [],
+  "lines": []
+}

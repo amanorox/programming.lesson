@@ -1,0 +1,28 @@
+{
+  "id": "step1_01",
+  "step": 1,
+  "order": 1,
+  "title": "まっすぐ すすもう",
+  "description": "ロボットを ゴールまで まっすぐ すすめて とめよう！",
+  "hint": "マスめ 1つが タイヤ 1かいてん（10cm）だよ。ゴールまで マスめが いくつ あるか かぞえてみよう。「まえに 3 かいてん すすむ」を つかうよ。",
+  "parBlocks": 1,
+  "showGridDefault": true,
+  "allowedBlocks": [
+    "event_start",
+    "move_rotations"
+  ],
+  "start": {
+    "x": 100,
+    "y": 200,
+    "angle": 0
+  },
+  "goal": {
+    "x": 400,
+    "y": 200,
+    "radius": 25,
+    "requireStop": true
+  },
+  "walls": [],
+  "zones": [],
+  "lines": []
+}

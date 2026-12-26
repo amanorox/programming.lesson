@@ -1,0 +1,82 @@
+{
+  "id": "step3_02",
+  "step": 3,
+  "order": 2,
+  "title": "いろタイルの めいろ",
+  "description": "あか＝みぎ、あお＝ひだり！ いろで まがって めいろを ぬけよう！",
+  "hint": "「ずっと くりかえす」の なかで「まえに ずっと すすむ」。「もし いろが あか なら みぎに 90ど」「もし いろが あお なら ひだりに 90ど」を いれよう。",
+  "parBlocks": 8,
+  "showGridDefault": false,
+  "allowedBlocks": [
+    "event_start",
+    "move_continuous",
+    "turn_angle",
+    "move_stop",
+    "control_forever",
+    "control_if",
+    "control_if_else",
+    "control_wait_until",
+    "sensor_color_is"
+  ],
+  "start": {
+    "x": 70,
+    "y": 330,
+    "angle": 0
+  },
+  "goal": {
+    "x": 414,
+    "y": 320,
+    "radius": 35,
+    "requireStop": false
+  },
+  "walls": [
+    {
+      "x": 300,
+      "y": 260,
+      "width": 30,
+      "height": 140
+    },
+    {
+      "x": 245,
+      "y": 200,
+      "width": 120,
+      "height": 50
+    },
+    {
+      "x": 150,
+      "y": 0,
+      "width": 100,
+      "height": 30
+    },
+    {
+      "x": 520,
+      "y": 80,
+      "width": 30,
+      "height": 140
+    }
+  ],
+  "zones": [
+    {
+      "x": 220,
+      "y": 300,
+      "width": 60,
+      "height": 60,
+      "color": "blue"
+    },
+    {
+      "x": 165,
+      "y": 60,
+      "width": 60,
+      "height": 60,
+      "color": "red"
+    },
+    {
+      "x": 440,
+      "y": 115,
+      "width": 60,
+      "height": 60,
+      "color": "red"
+    }
+  ],
+  "lines": []
+}

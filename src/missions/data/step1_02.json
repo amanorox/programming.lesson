@@ -1,0 +1,36 @@
+{
+  "id": "step1_02",
+  "step": 1,
+  "order": 2,
+  "title": "かどを まがろう",
+  "description": "かべを よけて、Lの かたちに すすんで ゴールしよう！",
+  "hint": "まず まえに 3かいてん。つぎに「ひだりに 90ど まわる」で うえを むいて、さいごに 2かいてん すすもう。",
+  "parBlocks": 3,
+  "showGridDefault": true,
+  "allowedBlocks": [
+    "event_start",
+    "move_rotations",
+    "turn_angle"
+  ],
+  "start": {
+    "x": 100,
+    "y": 300,
+    "angle": 0
+  },
+  "goal": {
+    "x": 400,
+    "y": 100,
+    "radius": 25,
+    "requireStop": true
+  },
+  "walls": [
+    {
+      "x": 120,
+      "y": 40,
+      "width": 200,
+      "height": 180
+    }
+  ],
+  "zones": [],
+  "lines": []
+}

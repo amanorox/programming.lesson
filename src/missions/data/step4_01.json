@@ -1,0 +1,117 @@
+{
+  "id": "step4_01",
+  "step": 4,
+  "order": 1,
+  "title": "ゆるやかな カーブ",
+  "description": "くろい せんに そって はしり、ゴールまで いこう！",
+  "hint": "「ずっと くりかえす」の なかに「もし いろが くろ なら ゆるく みぎ、でなければ ゆるく ひだり」を いれると、せんの ふちを たどれるよ。",
+  "parBlocks": 5,
+  "showGridDefault": false,
+  "allowedBlocks": [
+    "event_start",
+    "move_curve",
+    "move_continuous",
+    "move_stop",
+    "set_speed",
+    "control_forever",
+    "control_if",
+    "control_if_else",
+    "control_repeat_until",
+    "control_wait_until",
+    "sensor_color_is"
+  ],
+  "start": {
+    "x": 60,
+    "y": 330,
+    "angle": 0
+  },
+  "goal": {
+    "x": 382,
+    "y": 95,
+    "radius": 45,
+    "requireStop": false
+  },
+  "walls": [],
+  "zones": [],
+  "lines": [
+    {
+      "color": "black",
+      "width": 24,
+      "smooth": true,
+      "points": [
+        {
+          "x": 30,
+          "y": 330
+        },
+        {
+          "x": 150,
+          "y": 330
+        },
+        {
+          "x": 173,
+          "y": 328.8
+        },
+        {
+          "x": 195.7,
+          "y": 325.2
+        },
+        {
+          "x": 218,
+          "y": 319.2
+        },
+        {
+          "x": 239.5,
+          "y": 311
+        },
+        {
+          "x": 260,
+          "y": 300.5
+        },
+        {
+          "x": 279.3,
+          "y": 288
+        },
+        {
+          "x": 297.2,
+          "y": 273.5
+        },
+        {
+          "x": 313.5,
+          "y": 257.2
+        },
+        {
+          "x": 328,
+          "y": 239.3
+        },
+        {
+          "x": 340.5,
+          "y": 220
+        },
+        {
+          "x": 351,
+          "y": 199.5
+        },
+        {
+          "x": 359.2,
+          "y": 178
+        },
+        {
+          "x": 365.2,
+          "y": 155.7
+        },
+        {
+          "x": 368.8,
+          "y": 133
+        },
+        {
+          "x": 370,
+          "y": 110
+        },
+        {
+          "x": 370,
+          "y": 0
+        }
+      ]
+    }
+  ]
+}
